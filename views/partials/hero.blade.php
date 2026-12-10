@@ -85,7 +85,7 @@
                 @endforeach
             </div>
         @endif
-        <a href="#decouvrir" class="btn btn-outline-secondary btn-sm d-inline-block mt-5 text-decoration-none">{{ trans('theme::theme.hero_scroll') }} <i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+        <a href="#discover" class="btn btn-outline-secondary btn-sm d-inline-block mt-5 text-decoration-none">{{ trans('theme::theme.hero_scroll') }} <i class="bi bi-chevron-down" aria-hidden="true"></i></a>
     </div>
 </section>
 @push('footer-scripts')

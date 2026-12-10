@@ -19,23 +19,23 @@
         "logo_size": "48"
     },
     "footer": {
-        "title": "Evoludex, le thème Pokémon de votre serveur",
-        "description": "Un thème Azuriom complet pour présenter votre serveur Pokémon, vos actualités et votre communauté Discord.",
-        "legal": "Non affilié à Nintendo, Game Freak, Creatures Inc., The Pokémon Company, Mojang Studios ou Microsoft.",
+        "title": "Evoludex, the Pokémon theme for your server",
+        "description": "A complete Azuriom theme to showcase your Pokémon server, your news and your Discord community.",
+        "legal": "Not affiliated with Nintendo, Game Freak, Creatures Inc., The Pokémon Company, Mojang Studios or Microsoft.",
         "social_pokeball": "1",
         "links": [
             {
-                "name": "Accueil",
+                "name": "Home",
                 "value": "/",
                 "new_tab": "0"
             },
             {
-                "name": "Actualités",
+                "name": "News",
                 "value": "/news",
                 "new_tab": "0"
             },
             {
-                "name": "Thème Evoludex",
+                "name": "Evoludex Theme",
                 "value": "https://github.com/clementbo50",
                 "new_tab": "1"
             }
@@ -43,7 +43,7 @@
     },
     "hero": {
         "visible": "1",
-        "description": "Evoludex habille votre serveur Pokémon avec un design inspiré du Pokédex, clair et moderne.",
+        "description": "Evoludex dresses your Pokémon server with a clean, modern design inspired by the Pokédex.",
         "show_description": "1",
         "bg": null,
         "buttons": [
@@ -53,7 +53,7 @@
             },
             {
                 "type": "link",
-                "label": "Voir le thème",
+                "label": "View the theme",
                 "value": "https://github.com/clementbo50",
                 "new_tab": "1"
             }
@@ -62,17 +62,17 @@
     "about": {
         "visible": "1",
         "show_title": "1",
-        "title": "Evoludex, un thème complet pour votre serveur",
+        "title": "Evoludex, a complete theme for your server",
         "show_description": "1",
-        "description": "Présentez votre univers, vos fonctionnalités et votre équipe dans une section claire et agréable à lire.",
+        "description": "Present your universe, your features and your team in a clear section that is pleasant to read.",
         "image": null,
         "caption": null
     },
     "news": {
         "visible": "1",
         "show_title": "1",
-        "title": "Les dernières actualités",
-        "description": "Retrouvez les annonces, mises à jour et événements de la communauté.",
+        "title": "Latest news",
+        "description": "Find community announcements, updates and events.",
         "show_description": "1",
         "show_author": "1",
         "show_date": "1"
@@ -80,8 +80,8 @@
     "stats": {
         "visible": "1",
         "show_title": "1",
-        "title": "Le serveur en un coup d'œil",
-        "description": "Joueurs connectés, membres et communauté Discord en temps réel.",
+        "title": "The server at a glance",
+        "description": "Connected players, members and Discord community in real time.",
         "show_description": "1",
         "discord_mode": "registered",
         "icon_backgrounds": {
@@ -93,21 +93,21 @@
     "discord": {
         "visible": "1",
         "show_title": "1",
-        "title": "Rejoignez la communauté Evoludex",
+        "title": "Join the Evoludex community",
         "invite": "evoludex",
         "highlights": [
             {
-                "label": "Annonces et événements",
+                "label": "Announcements and events",
                 "icon": "bi-trophy-fill",
                 "color": "#fbe0dc"
             },
             {
-                "label": "Entraide entre joueurs",
+                "label": "Player help and support",
                 "icon": "bi-chat-dots-fill",
                 "color": "#e4e2fa"
             },
             {
-                "label": "Salons thématiques",
+                "label": "Topic channels",
                 "icon": "bi-hash",
                 "color": "#ddf3e6"
             }

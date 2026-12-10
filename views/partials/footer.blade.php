@@ -1,31 +1,34 @@
 <footer class="mt-auto pt-5 pb-3 poke-footer-split position-relative bg-body">
     <div class="container">
-          <div class="d-flex align-items-end justify-content-end mb-0">
-            <div class="poke-battle-header d-flex gap-2 align-items-center flex-wrap justify-content-center overflow-hidden mw-100">
-                @php
-                    $pokeSocialIcons = [
-                        'discord' => 'discord-pokeball.svg',
-                        'youtube' => 'youtube-pokeball.svg',
-                        'twitter' => 'twitter-pokeball.svg',
-                        'x-twitter' => 'x-pokeball.svg',
-                        'steam' => 'steam-pokeball.svg',
-                        'instagram' => 'instagram-pokeball.svg',
-                        'facebook' => 'facebook-pokeball.svg',
-                    ];
-                @endphp
-                @foreach(social_links() as $link)
-                    @if(theme_config('footer.social_pokeball', true) && isset($pokeSocialIcons[$link->type]))
-                        <a href="{{ $link->value }}" title="{{ $link->title }}" target="_blank" rel="noopener noreferrer" data-bs-toggle="tooltip" class="d-inline-block" aria-label="{{ $link->title }}">
-                            <img src="{{ theme_asset('img/' . $pokeSocialIcons[$link->type]) }}" alt="" aria-hidden="true" width="48" height="48">
-                        </a>
-                    @else
-                        <a href="{{ $link->value }}" title="{{ $link->title }}" target="_blank" rel="noopener noreferrer" data-bs-toggle="tooltip" class="d-inline-flex align-items-center justify-content-center rounded-circle text-white fs-5" style="width: 48px; height: 48px; background: {{ $link->color }}">
-                            <i class="{{ $link->icon }}"></i>
-                        </a>
-                    @endif
-                @endforeach
+        @php
+            $pokeSocialIcons = [
+                'discord' => 'discord-pokeball.svg',
+                'youtube' => 'youtube-pokeball.svg',
+                'twitter' => 'twitter-pokeball.svg',
+                'x-twitter' => 'x-pokeball.svg',
+                'steam' => 'steam-pokeball.svg',
+                'instagram' => 'instagram-pokeball.svg',
+                'facebook' => 'facebook-pokeball.svg',
+            ];
+            $pokeSocialLinks = social_links();
+        @endphp
+        @if($pokeSocialLinks->isNotEmpty())
+            <div class="d-flex align-items-end justify-content-end mb-0">
+                <div class="poke-battle-header d-flex gap-2 align-items-center flex-wrap justify-content-center overflow-hidden mw-100">
+                    @foreach($pokeSocialLinks as $link)
+                        @if(theme_config('footer.social_pokeball', true) && isset($pokeSocialIcons[$link->type]))
+                            <a href="{{ $link->value }}" title="{{ $link->title }}" target="_blank" rel="noopener noreferrer" data-bs-toggle="tooltip" class="d-inline-block" aria-label="{{ $link->title }}">
+                                <img src="{{ theme_asset('img/' . $pokeSocialIcons[$link->type]) }}" alt="" aria-hidden="true" width="48" height="48">
+                            </a>
+                        @else
+                            <a href="{{ $link->value }}" title="{{ $link->title }}" target="_blank" rel="noopener noreferrer" data-bs-toggle="tooltip" class="d-inline-flex align-items-center justify-content-center rounded-circle text-white fs-5" style="width: 48px; height: 48px; background: {{ $link->color }}">
+                                <i class="{{ $link->icon }}"></i>
+                            </a>
+                        @endif
+                    @endforeach
+                </div>
             </div>
-        </div>
+        @endif
         <div class="poke-panel position-relative p-3 p-lg-4 overflow-hidden">
 
         @php

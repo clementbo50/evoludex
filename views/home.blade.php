@@ -12,7 +12,7 @@
 @if(theme_config('hero.visible', true))
     @include('partials.hero')
 @endif
-    <main id="decouvrir">
+    <main id="discover">
         <h1 class="visually-hidden">{{ trans('theme::theme.home_heading', ['name' => site_name(), 'game' => game()->name()]) }}</h1>
         @include('elements.session-alerts')
 

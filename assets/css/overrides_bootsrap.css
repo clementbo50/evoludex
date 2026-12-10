@@ -632,7 +632,7 @@
     height: 52px;
     border: 3px solid var(--poke-nav-edge);
     box-shadow: var(--poke-shadow-hard-md);
-    z-index: 1020;
+    z-index: 1;
 }
 
 .navbar-brand {

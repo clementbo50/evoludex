@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Visuel par défaut pour une actualité sans image">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="news-placeholder-title news-placeholder-desc">
+  <title id="news-placeholder-title">Default news visual</title>
+  <desc id="news-placeholder-desc">Pokéball illustration with the text Evoludex, News and Image coming soon, used for a news post without an image.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#2B5FA6"/>
@@ -31,7 +33,7 @@
   </g>
 
   <text x="600" y="568" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff" letter-spacing="7">EVOLUDEX</text>
-  <text x="600" y="622" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="26" fill="#ffffff" opacity="0.82" letter-spacing="5">ACTUALITÉ</text>
-  <rect x="486" y="658" width="228" height="40" rx="20" fill="#ffffff" opacity="0.14"/>
-  <text x="600" y="686" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="600" fill="#ffffff" opacity="0.9" letter-spacing="2.5">IMAGE À VENIR</text>
+  <text x="600" y="622" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="26" fill="#ffffff" opacity="0.82" letter-spacing="5">NEWS</text>
+  <rect x="450" y="658" width="300" height="40" rx="20" fill="#ffffff" opacity="0.14"/>
+  <text x="600" y="686" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="600" fill="#ffffff" opacity="0.9" letter-spacing="2.5">IMAGE COMING SOON</text>
 </svg>
